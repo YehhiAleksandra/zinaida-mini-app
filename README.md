@@ -1,6 +1,6 @@
 # zinaida-mini-app
 
-Telegram Mini App for **Зинаида** ([digital-oracle](https://github.com/YehhiAleksandra/digital-oracle)) — quick horoscope and numerology **without LLM** (client-side math, same logic as [astro-core](https://github.com/YehhiAleksandra/astro-core)).
+Telegram Mini App for **Зинаида** (digital-oracle (private repository / закрытый репозиторий)) — quick horoscope and numerology **without LLM** (client-side math, same logic as [astro-core](https://github.com/YehhiAleksandra/astro-core)).
 
 **Live:** [zinaida-mini-app.vercel.app](https://zinaida-mini-app.vercel.app/)
 
@@ -34,7 +34,7 @@ npm run preview
 
 ## Related
 
-- [digital-oracle](https://github.com/YehhiAleksandra/digital-oracle)
+- digital-oracle (private repository / закрытый репозиторий)
 - [astro-core](https://github.com/YehhiAleksandra/astro-core)
 - [oracle-gateway](https://github.com/YehhiAleksandra/oracle-gateway)
 
